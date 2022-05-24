@@ -20,4 +20,4 @@
      ```
      docker run --rm -i -v={host-volume-path}:{container-volume-path} busybox find {container-volume-path} -type f - maxdepth 4
      ```
-     This runs the linux command [find](https://man7.org/linux/man-pages/man1/find.1.html) on {container-volume-path} dir tree using [busybox](https://hub.docker.com/_/busybox), and lists files up to 4 levels of depth.
+     This runs the linux command [find](https://man7.org/linux/man-pages/man1/find.1.html) on `{container-volume-path}` dir tree using [busybox](https://hub.docker.com/_/busybox), and lists files up to 4 levels of depth.
