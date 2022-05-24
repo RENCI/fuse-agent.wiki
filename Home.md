@@ -1,3 +1,5 @@
+# Architecture
+
 The ImmCellFIE suite of tools have a plugin based architecture.
 
 * [fuse-agent](https://github.com/RENCI/fuse-agent) is the central orchestrating agent that interfaces between the frontend and backend components.
