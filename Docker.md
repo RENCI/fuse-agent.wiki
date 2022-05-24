@@ -16,3 +16,7 @@
       * [Stop](https://docs.docker.com/engine/reference/commandline/container_stop/) running containers associated with the volume.
       * [Delete](https://docs.docker.com/engine/reference/commandline/container_prune/) unused containers: `docker container prune`.
       * [Recreate](https://docs.docker.com/engine/reference/commandline/volume_create/) the docker volumes by specifying the correct path.
+   * Check if docker volume has mounted correctly: 
+     ```
+     docker run --rm -i -v={host-volume-path}:{container-volume-path} busybox find {container-volume-path} -type f - maxdepth 4
+     ```
