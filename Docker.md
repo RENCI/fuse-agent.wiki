@@ -12,6 +12,6 @@
 * [Data](https://docs.docker.com/engine/reference/commandline/stats/) stream of running containers: ` docker stats [OPTIONS] [CONTAINER...]`
 * `docker volume` errors:
    * `docker volume create` does not throw an error even if `/path/to/volume` for `device` parameter is incorrectly specified, but can fail with `No such file or directory`. To fix:
-   * Stop running containers associated with the volume.
-   * [Delete](https://docs.docker.com/engine/reference/commandline/container_prune/) unused containers: `docker container prune`.
-   * Recreate the docker volumes by specifying the correct path.
+      * [Stop](https://docs.docker.com/engine/reference/commandline/container_stop/) running containers associated with the volume.
+      * [Delete](https://docs.docker.com/engine/reference/commandline/container_prune/) unused containers: `docker container prune`.
+      * [Recreate](https://docs.docker.com/engine/reference/commandline/volume_create/) the docker volumes by specifying the correct path.
