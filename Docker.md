@@ -8,6 +8,7 @@
 ## Troubleshooting
 
 * [List](https://docs.docker.com/engine/reference/commandline/logs/) docker containers: `docker container ls`
+* [List](https://docs.docker.com/engine/reference/commandline/volume_ls/) docker volumes: `docker volume ls [OPTIONS]`
 * [Diagnose](https://docs.docker.com/engine/reference/commandline/logs/) container errors: `docker logs [OPTIONS] CONTAINER`
 * [Data](https://docs.docker.com/engine/reference/commandline/stats/) stream of running containers: ` docker stats [OPTIONS] [CONTAINER...]`
 * `docker volume` errors:
