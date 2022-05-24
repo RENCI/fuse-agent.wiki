@@ -1,4 +1,4 @@
-# Installing Python for Linux
+# Installing Python
 
 Check the native version of python:
 ```
