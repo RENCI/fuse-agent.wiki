@@ -1,5 +1,5 @@
 # Portal
-The ImmCellFIE portal to conduct CellFIE and PCA analysis can be accessed [here](http://immcellfie.edc.renci.org/).
+The ImmCellFIE portal to conduct CellFIE and PCA analysis can be accessed [here](http://immcellfie.renci.org/).
 
 # Architecture
 
