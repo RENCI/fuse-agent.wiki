@@ -1,8 +1,8 @@
-## Installing [docker](https://docs.docker.com/desktop/mac/install/)
-
-## Installing [docker-compose](https://docs.docker.com/compose/install/)
-
-### Setting up [docker volumes](https://docs.docker.com/storage/volumes/)
+## Installation and setup
+* [docker engine](https://docs.docker.com/engine/install/)
+* [docker desktop](https://docs.docker.com/engine/install/) (optional)
+* [docker-compose](https://docs.docker.com/compose/install/)
+* [docker volumes](https://docs.docker.com/storage/volumes/) - setup
 
 
 ## Troubleshooting
