@@ -9,8 +9,8 @@
 
 * [List](https://docs.docker.com/engine/reference/commandline/logs/) docker containers: `docker container ls`
 * [List](https://docs.docker.com/engine/reference/commandline/volume_ls/) docker volumes: `docker volume ls [OPTIONS]`
-* [Diagnose](https://docs.docker.com/engine/reference/commandline/logs/) container errors: `docker logs [OPTIONS] CONTAINER`
-* [Data](https://docs.docker.com/engine/reference/commandline/stats/) stream of running containers: ` docker stats [OPTIONS] [CONTAINER...]`
+* [Diagnose](https://docs.docker.com/engine/reference/commandline/logs/) container errors: `docker logs [OPTIONS] CONTAINER_ID`
+* [Data](https://docs.docker.com/engine/reference/commandline/stats/) stream of running containers: ` docker stats [OPTIONS] [CONTAINER_ID]`
 * `docker volume` errors:
    * `docker volume create` does not throw an error even if `/path/to/volume` for `device` parameter is incorrectly specified, but can fail with `No such file or directory`. To fix:
       * [Stop](https://docs.docker.com/engine/reference/commandline/container_stop/) running containers associated with the volume.
